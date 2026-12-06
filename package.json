@@ -1,0 +1,11 @@
+{
+  "name": "agentsonair-demo",
+  "version": "1.0.0",
+  "description": "A tiny checkout pricing library used to demo agentsOnAir.",
+  "type": "module",
+  "main": "src/cart.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
